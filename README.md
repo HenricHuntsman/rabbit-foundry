@@ -1,10 +1,20 @@
-# Rabbit Code 🐇💻
+# Rabbit Code
 
-**Rabbit Code** is a local-first, open coding-agent platform built around your own models, your own tools, and your own machine.
+Rabbit Code is a local-first coding assistant for Linux. Inspect a repository, resume a session or try a model through Ollama, llama.cpp or the Rabbit gateway. The `rabbit_foundry` Python package provides the training and research tools.
 
-It is being built as an alternative to depending on paywalled coding-agent platforms. Rabbit Code itself has no subscription gate. Local models can run through Rabbit-native checkpoints, Ollama, llama.cpp, or any compatible local endpoint. External providers can remain optional adapters when the user deliberately chooses them.
+[First boot](docs/FIRST_BOOT.md) · [Model gateway](docs/MODEL_GATEWAY.md) · [Architecture](docs/ARCHITECTURE.md) · [Test runs](https://github.com/HenricHuntsman/rabbit-foundry/actions/workflows/tests.yml)
 
-The existing `rabbit_foundry` Python package remains the model-training and research backend while the new Rabbit Code agent runtime is built on top.
+## Try the CLI
+
+From a trusted checkout with Python 3.11 or newer, install the launcher and check your environment.
+
+```bash
+bash scripts/install_rabbit.sh
+"$HOME/.local/bin/rabbit" doctor
+"$HOME/.local/bin/rabbit" models
+```
+
+The default launcher points to this checkout. Keep the source directory in place. Model weights are separate, and external providers are optional. To remove the launcher, run `bash scripts/install_rabbit.sh --uninstall`.
 
 ## Vision
 
